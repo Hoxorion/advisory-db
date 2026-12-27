@@ -1,0 +1,15 @@
+# Every file is checked as the registry writes it before anything is merged; pull requests
+# are sorted, and inactive ones closed (see Hoxorion/.github).
+name: Checks
+
+on:
+  push:
+    branches: [ master ]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  advisories:
+    uses: Hoxorion/.github/.github/workflows/advisory-db.yml@master
