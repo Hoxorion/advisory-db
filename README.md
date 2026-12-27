@@ -14,9 +14,17 @@ shown on [hoxorion.org/advisories](https://hoxorion.org/advisories) and on its p
 - **A flaw that is not public yet**, or one in Hoxorion itself: do not open an issue. Write to
   contato@nullsablex.com and wait for a fix before going public.
 
-For now advisories enter only through the site, which writes this repository. Pull requests
-are checked but not merged until the registry can import them (the next file it writes would
-otherwise drop what the pull request added).
+Pull requests are welcome too, as with RustSec:
+
+1. Add your advisory to the package's file (create it at the package's path if there is none),
+   with `id = "HXN-0000-0000"` and `url = "https://hoxorion.org/advisories/HXN-0000-0000"`.
+   Edits to an existing advisory change it in place.
+2. The checks must pass and a maintainer must approve.
+3. Once merged, the registry takes the advisory in, gives it its code and opens a pull request
+   that writes the file back with it. The advisory then shows on the site and in `hxn audit`.
+
+The registry writes here through pull requests too, from a branch `registry/<path>`: they
+merge themselves once the checks pass, since what they carry was already reviewed on the site.
 
 ## Layout
 
@@ -70,7 +78,7 @@ automatic = true
 
 | key | required | meaning |
 |---|---|---|
-| `id` | yes | `HXN-YYYY-NNNN`, given by the registry when it publishes; never reused |
+| `id` | yes | `HXN-YYYY-NNNN`, given by the registry when it publishes; never reused. A pull request adding an advisory uses `HXN-0000-0000` |
 | `package` | yes | the package, as in the index |
 | `kind` | yes | `vulnerability`, `unsound` (can misbehave, with no known attack), `unmaintained` (declared by the authors) or `notice` |
 | `severity` | for a vulnerability | `low`, `medium`, `high` or `critical`; only a vulnerability has one |
