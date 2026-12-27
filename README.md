@@ -3,7 +3,13 @@
 [![Checks][checks-image]][checks-link]
 [![License: CC0-1.0][license-image]][license-link]
 [![Advisories][site-image]][site-link]
-[![Made in Brazil][brazil-image]][brazil-link]
+
+<a href="https://feitonobrasil.dev.br">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://selo.feitonobrasil.dev.br/en/branco-colorido/1x.svg">
+    <img src="https://selo.feitonobrasil.dev.br/en/colorido/1x.svg" alt="Made in Brazil" height="40">
+  </picture>
+</a>
 
 Security advisories for packages in the [Hoxorion registry](https://hoxorion.org/packages),
 modelled on [RustSec](https://rustsec.org). `hxn audit` reads it, and so do `hxn add`,
@@ -148,5 +154,3 @@ any tool or database may copy them without asking.
 [license-link]: https://creativecommons.org/publicdomain/zero/1.0/
 [site-image]: https://img.shields.io/badge/advisories-hoxorion.org-0b7285.svg
 [site-link]: https://hoxorion.org/advisories
-[brazil-image]: https://img.shields.io/badge/made%20in-Brazil-009c3b.svg?labelColor=ffdf00
-[brazil-link]: https://github.com/Hoxorion
