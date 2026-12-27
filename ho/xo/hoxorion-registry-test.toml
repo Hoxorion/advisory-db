@@ -10,3 +10,12 @@ parts = [ "includes" ]
 patched = [ ">= 0.2.0" ]
 published = "2026-12-27"
 url = "https://hoxorion.org/advisories/HXN-2026-0001"
+
+[[advisories]]
+id = "HXN-0000-0000"
+package = "hoxorion-registry-test"
+kind = "unmaintained"
+title = "Test advisory sent by pull request, not a real issue"
+description = "Sent by hand through a pull request, to test that the registry takes it in and gives it an id."
+published = "2026-12-27"
+url = "https://hoxorion.org/advisories/HXN-0000-0000"
